@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Dentro - O rolê certo com a galera certa</title>
+    <!-- Inclui o framework Tailwind CSS para o estilo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a0033; /* Roxo escuro para o fundo */
+        }
+        .bg-custom-purple { background-color: #4B0082; }
+        .bg-custom-wine { background-color: #800020; }
+        .bg-custom-yellow { background-color: #FFD700; }
+        .bg-custom-red { background-color: #FF0000; }
+        .bg-custom-orange { background-color: #FFA500; }
+        .text-custom-yellow { color: #FFD700; }
+        .text-custom-orange { color: #FFA500; }
+
+        /* Animação de brilho para o botão */
+        @keyframes glowing {
+            0% { box-shadow: 0 0 -10px #FFD700; }
+            50% { box-shadow: 0 0 20px #FFD700; }
+            100% { box-shadow: 0 0 -10px #FFD700; }
+        }
+        .glowing-btn:hover { animation: glowing 1.5s infinite; }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- Seção de Cabeçalho (Header) -->
+    <header class="bg-custom-wine text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center flex-wrap">
+            <div class="flex items-center space-x-2">
+                <!-- Ícone do logo feito com SVG inline -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-party-popper"><path d="M5.8 11.3 7 14l-4.2 2.1a3 3 0 0 0 1.7 5l4.3-2.1a3 3 0 0 0 1.4 0L14 20l2.1-4.2a3 3 0 0 0 0-1.4l-2.1-4.3a3 3 0 0 0-5 1.7Z"/><path d="m20.8 7.2-2.1-2.1a3 3 0 0 0-5 1.7l-2.1 4.3a3 3 0 0 0 1.4 0L14 10l4.2-2.1a3 3 0 0 0-1.7-5L14 7l-2.1-4.2a3 3 0 0 0 0-1.4l-4.3-2.1a3 3 0 0 0-1.7 5l-2.1 4.3a3 3 0 0 0 1.4 0L10 12l4.2 2.1a3 3 0 0 0 5-1.7Z"/></svg>
+                <div class="flex flex-col md:flex-row md:items-center">
+                    <span class="text-2xl font-bold text-custom-yellow">To Dentro</span>
+                    <span class="text-xs md:text-sm font-light text-white ml-0 md:ml-2">O rolê certo com a galera certa</span>
+                </div>
+            </div>
+            <!-- Menu de navegação para desktop -->
+            <nav class="hidden md:flex space-x-8 text-lg font-semibold mt-4 md:mt-0">
+                <a href="#hero" class="hover:text-custom-yellow transition-colors">Início</a>
+                <a href="#features" class="hover:text-custom-yellow transition-colors">Funcionalidades</a>
+                <a href="#testimonials" class="hover:text-custom-yellow transition-colors">Depoimentos</a>
+                <a href="#download" class="hover:text-custom-yellow transition-colors">Download</a>
+            </nav>
+            <!-- Botão de menu para celular -->
+            <button id="menu-btn" class="text-custom-yellow md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+        <!-- Menu móvel (oculto por padrão) -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 text-center">
+            <a href="#hero" class="block py-2 text-lg border-b border-gray-700 hover:bg-custom-purple transition-colors">Início</a>
+            <a href="#features" class="block py-2 text-lg border-b border-gray-700 hover:bg-custom-purple transition-colors">Funcionalidades</a>
+            <a href="#testimonials" class="block py-2 text-lg border-b border-gray-700 hover:bg-custom-purple transition-colors">Depoimentos</a>
+            <a href="#download" class="block py-2 text-lg hover:bg-custom-purple transition-colors">Download</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section id="hero" class="bg-gradient-to-br from-custom-purple to-custom-red py-20 md:py-32 text-center text-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                        Seu <span class="text-custom-yellow">Rolê</span> Começa Aqui.
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8">
+                        Conectamos você aos lugares e pessoas que combinam com seu estilo. Encontre eventos, bares, shows e muito mais, tudo em um só lugar!
+                    </p>
+                    <a href="#download" class="glowing-btn inline-block bg-custom-orange text-white text-lg font-bold py-4 px-8 rounded-full shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        Baixe o App Agora!
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Funcionalidades -->
+        <section id="features" class="py-20 bg-custom-purple text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-5xl font-bold mb-12 text-custom-yellow">Funcionalidades Incríveis</h2>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <!-- Card de Funcionalidade 1 -->
+                    <div class="p-6 bg-custom-wine rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:scale-105">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-check mx-auto mb-4"><path d="M11 20A10 10 0 1 0 3.7 10.4a10 10 0 0 0-.4 5.6L2 22l6-2-2-6a8 8 0 1 1-2.9-6.3"/><path d="m15 17 2 2 4-4"/></svg>
+                        <h3 class="text-2xl font-semibold mb-2">Encontre seu Rolê</h3>
+                        <p>Descubra eventos e lugares baseados nos seus interesses e na sua localização.</p>
+                    </div>
+                    <!-- Card de Funcionalidade 2 -->
+                    <div class="p-6 bg-custom-wine rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:scale-105">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users-2 mx-auto mb-4"><path d="M14 19a6 6 0 0 0-12 0"/><circle cx="8" cy="10" r="4"/><path d="M22 19a6 6 0 0 0-6-6 4 4 0 0 0-2 0"/><circle cx="16" cy="10" r="4"/></svg>
+                        <h3 class="text-2xl font-semibold mb-2">Conecte-se</h3>
+                        <p>Convide amigos ou conheça novas pessoas com gostos parecidos em tempo real.</p>
+                    </div>
+                    <!-- Card de Funcionalidade 3 -->
+                    <div class="p-6 bg-custom-wine rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:scale-105">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-plus"><path d="M8 2v4"/><path d="M16 2v4"/><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"/><path d="M3 10h18"/><path d="M16 19h6"/><path d="M19 16v6"/></svg>
+                        <h3 class="text-2xl font-semibold mb-2">Eventos ao seu Gosto</h3>
+                        <p>Notificações sobre shows, festas, e eventos exclusivos na sua região.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos (Testimonials) -->
+        <section id="testimonials" class="py-20 bg-custom-orange text-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-5xl font-bold text-center mb-12 text-custom-wine">O Que o Pessoal Está Dizendo</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Depoimento 1 -->
+                    <div class="bg-white text-gray-800 p-8 rounded-lg shadow-xl">
+                        <p class="italic mb-4">"O To Dentro mudou minha vida social! Descobri uma banda incrível na minha cidade e fiz novos amigos. O app é super intuitivo e divertido!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/60x60/800020/FFFFFF?text=J" alt="Foto de João" class="rounded-full w-12 h-12 mr-4 border-2 border-custom-red">
+                            <div>
+                                <h4 class="font-bold">João S.</h4>
+                                <span class="text-sm text-yellow-500">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Depoimento 2 -->
+                    <div class="bg-white text-gray-800 p-8 rounded-lg shadow-xl">
+                        <p class="italic mb-4">"Nunca pensei que seria tão fácil achar pessoas com o mesmo gosto musical que o meu. O app me conectou a um grupo de fãs e agora vamos aos shows juntos!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/60x60/4B0082/FFFFFF?text=M" alt="Foto de Maria" class="rounded-full w-12 h-12 mr-4 border-2 border-custom-red">
+                            <div>
+                                <h4 class="font-bold">Maria P.</h4>
+                                <span class="text-sm text-yellow-500">★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Depoimento 3 -->
+                    <div class="bg-white text-gray-800 p-8 rounded-lg shadow-xl">
+                        <p class="italic mb-4">"O design do app é maravilhoso! As cores, a fluidez, tudo é pensado para o usuário. Recomendo muito para quem quer sair da rotina."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/60x60/FFD700/FFFFFF?text=P" alt="Foto de Pedro" class="rounded-full w-12 h-12 mr-4 border-2 border-custom-red">
+                            <div>
+                                <h4 class="font-bold">Pedro A.</h4>
+                                <span class="text-sm text-yellow-500">★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Download (CTA) -->
+        <section id="download" class="py-20 text-center bg-custom-wine text-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 text-custom-yellow">Pronto para o seu próximo Rolê?</h2>
+                <p class="text-xl md:text-2xl mb-8">Junte-se a milhares de pessoas e encontre sua tribo hoje mesmo!</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="inline-flex items-center bg-gray-900 text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-gray-800 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-apple h-6 w-6 mr-2"><path d="M12 20.94c1.5 0 2.5.76 2.96-.06C16.82 17.58 18 16.29 18 13.5c0-1.83-.87-3.67-3.56-4.99C13.25 7.14 12 5.12 12 3c-1.25 2.12-2.4 4.14-2.44 5.51C6.87 9.83 6 11.67 6 13.5c0 2.79 1.18 4.08 3.04 7.38.46.82 1.46.06 2.96-.06zM9.5 3.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5z"/></svg>
+                        App Store
+                    </a>
+                    <a href="#" class="inline-flex items-center bg-gray-900 text-white font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-gray-800 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play-circle h-6 w-6 mr-2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="bg-custom-red text-white py-8">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2025 To Dentro. Todos os direitos reservados.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="hover:text-custom-yellow">Política de Privacidade</a>
+                <a href="#" class="hover:text-custom-yellow">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para o menu móvel -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // Adiciona um listener de clique no botão do menu
+            menuBtn.addEventListener('click', () => {
+                // Alterna a classe 'hidden' para mostrar ou esconder o menu móvel
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
